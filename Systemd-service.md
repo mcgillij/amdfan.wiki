@@ -19,7 +19,7 @@ WantedBy=multi-user.target
 ```
 
 ***
-##  **Installing the systemd service**
+##  **Installing the systemd service from aur**
 
 _**If you installed via the AUR**_, the service is already installed, and you just need to start/enable it. If you installed via pip/pipenv or poetry, you can generate your systemd service file with the following command.
 
